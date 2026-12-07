@@ -10,7 +10,7 @@
 	product_ads = "Crack capitalist skulls!;Beat some heads in!;Don't forget - harm is good!;Your weapons are right here.;Handcuffs!;Freeze, scumbag!;Don't tase me bro!;Tase them, bro.;Why not have a donut?"
 	icon_state = "sec"
 	icon_vend = "sec-vend"
-	req_access = list(/datum/access/security::id)
+	req_access = list(/datum/access/horizon/security::id)
 	vend_id = "security"
 	products = list(
 		/obj/item/handcuffs = 20,
@@ -62,7 +62,7 @@
 	name = "Tactical Express"
 	desc = "Everything you need to ensure corporate bureaucracy makes it another day."
 	icon_state = "tact"
-	req_access = list(/datum/access/security::id)
+	req_access = list(/datum/access/horizon/security::id)
 	vend_id = "tactical" // Refill cartridge DNE 2025/07
 	products = list(
 		/obj/item/clothing/accessory/storage/bandolier = 4,
@@ -90,8 +90,8 @@
 /obj/structure/machinery/vending/tacticool/ert //Slightly more !FUN!
 	name = "Nanosecurity Plus"
 	desc = "For when shit really goes down; the private contractor's personal armory."
-	req_access = list(/datum/access/security::id)
-	vend_id = "ert" // Refill cartridge DNE 2025/07
+	req_access = list(/datum/access/horizon/security::id)
+	vend_id = "ert"
 	products = list(
 		/obj/item/storage/box/shells/slugs = 2,
 		/obj/item/storage/box/shells/buckshot = 2,

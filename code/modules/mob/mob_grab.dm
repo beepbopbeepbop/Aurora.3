@@ -5,6 +5,34 @@
 /mob/living/proc/attempt_grab(var/mob/living/grabber)
 	return 1
 
+/// Pays for initiating a grab. Upgrading or maintaining a grab does not use this.
+/mob/living/proc/pay_grab_cost()
+	if(isipc(src))
+		var/mob/living/carbon/human/H = src
+		var/obj/item/cell/cell = astype(H.internal_organs_by_name[BP_CELL], /obj/item/organ/internal/machine/power_core)?.cell
+		if(!cell || cell.charge < cell.maxcharge / 40)
+			to_chat(src, SPAN_WARNING("You don't have enough power to grab someone!"))
+			return FALSE
+		cell.use(cell.maxcharge / 40)
+		return TRUE
+	if(max_stamina <= 0)
+		var/nutrition_cost = max_nutrition / 10
+		if(nutrition < nutrition_cost)
+			to_chat(src, SPAN_WARNING("You don't have enough energy to grab someone!"))
+			return FALSE
+		nutrition -= nutrition_cost
+		return TRUE
+	var/stamina_cost = GRAB_STAMINA_COST
+	if(iscarbon(src))
+		var/mob/living/carbon/C = src
+		if(C.is_drowsy())
+			stamina_cost *= 1.25
+	if(stamina < stamina_cost)
+		to_chat(src, SPAN_WARNING("You're too tired to grab someone!"))
+		return FALSE
+	stamina -= stamina_cost
+	return TRUE
+
 /**
  * Returns the maximum mass, in kilograms, that this mob can comfortably lift.
  * Conditioning modifies effective mass, while species strength supplies the
@@ -48,7 +76,8 @@
 	var/dancing //determines if assailant and affecting keep looking at each other. Basically a wrestling position
 	/// Prevents routine fireman-carry positioning from overriding a bench press animation.
 	var/bench_pressing = FALSE
-	var/has_choked = FALSE //Used as a counter for choking people.
+	/// Prevents multiple concurrent choke-out timers without exposing a transient grab state.
+	var/has_choked = FALSE
 
 	var/obj/item/grab/linked_grab
 	var/wielded = FALSE
@@ -71,6 +100,9 @@
 	if(affecting.anchored || !assailant.Adjacent(victim))
 		return INITIALIZE_HINT_QDEL
 
+	if(HAS_TRAIT(affecting, TRAIT_LEANING))
+		affecting.stop_leaning()
+
 	affecting.grabbed_by += src
 
 	hud = new /atom/movable/screen/grab(src)
@@ -91,7 +123,7 @@
 //Used by throw code to hand over the mob, instead of throwing the grab. The grab is then deleted by the throw code.
 /obj/item/grab/proc/throw_held()
 	if(affecting)
-		if(affecting.buckled_to && affecting.buckled_to != assailant) // can't throw in fireman carries atm, but future proofing
+		if(affecting.buckled_to && affecting.buckled_to != assailant) // Do not throw someone secured to another object or mob.
 			return null
 		if(state >= GRAB_AGGRESSIVE)
 			animate(affecting, pixel_x = affecting.get_standard_pixel_x(), pixel_y = affecting.get_standard_pixel_y(), 4, 1)
@@ -179,13 +211,15 @@
 			if(!(A.species.flags & NO_BREATHE))
 				A.losebreath = max(A.losebreath + 3, 5)
 				A.adjustOxyLoss(3)
-				if(affecting.stat == CONSCIOUS)
-					state = GRAB_UPGRADING
-					if(do_mob(assailant, affecting, 150))
+				if(affecting.stat == CONSCIOUS && !has_choked)
+					has_choked = TRUE
+					var/choked_out = do_mob(assailant, affecting, 150)
+					if(QDELETED(src))
+						return PROCESS_KILL
+					if(choked_out && state == GRAB_KILL && affecting == A)
 						A.visible_message(SPAN_WARNING("[A] falls unconscious..."), FONT_LARGE(SPAN_DANGER("The world goes dark as you fall unconscious...")))
 						A.Paralyse(20)
-					if(state == GRAB_UPGRADING)
-						state = GRAB_KILL
+					has_choked = FALSE
 		else if(istype(affecting, /mob/living/simple_animal))
 			if(affecting.stat != DEAD)
 				affecting.health -= 1
@@ -253,6 +287,7 @@
 				assailant.set_dir(get_dir(assailant, affecting))
 		if(GRAB_AGGRESSIVE)
 			shift = 12
+			affecting.update_canmove()
 		if(GRAB_NECK, GRAB_UPGRADING)
 			shift = -10
 			adir = assailant.dir
@@ -450,6 +485,8 @@
 	if(affecting)
 		ADD_FALLING_ATOM(affecting) // Makes the grabbee check if they can fall.
 		affecting.grabbed_by -= src
+		if(!QDELETED(affecting))
+			affecting.update_canmove()
 		affecting = null
 	if(assailant)
 		if(assailant.client)
@@ -510,8 +547,9 @@
 	icon_state = "!reinforce"
 	hud.icon_state = "!reinforce"
 
-/obj/item/grab/proc/move_affecting()
-	if(affecting && assailant.Adjacent(affecting)) // Only move if it's near us.
+/obj/item/grab/proc/move_affecting(datum/source, atom/old_loc)
+	SIGNAL_HANDLER
+	if(affecting && affecting.buckled_to == assailant && (assailant.Adjacent(affecting) || old_loc?.Adjacent(affecting)))
 		affecting.forceMove(assailant.loc)
 
 /obj/item/grab/proc/bench_press_carried_person(mob/living/carbon/human/user)

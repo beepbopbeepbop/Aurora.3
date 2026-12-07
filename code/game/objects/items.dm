@@ -312,6 +312,10 @@
 /atom/proc/get_cell()
 	return DEVICE_NO_CELL
 
+/// Portable analyzers override this; integrated analyzer components remain free.
+/atom/proc/consume_analyzer_power(mob/user)
+	return TRUE
+
 //Checks if the item is being held by a mob, and if so, updates the held icons
 /obj/item/proc/update_held_icon()
 	if(ismob(src.loc))
@@ -387,6 +391,10 @@
 		return 100
 	return clamp(round((T0C - min_cold_protection_temperature) / (T0C - WINTER_MIN_COLD_PROTECTION_TEMPERATURE) * 80, 1), 0, 80)
 
+/// Returns the flash protection this item provides while equipped by the given human.
+/obj/item/proc/get_equipped_flash_protection(mob/living/carbon/human/wearer)
+	return FLASH_PROTECTION_NONE
+
 /obj/item/Topic(href, href_list)
 	if(href_list["examine_armor"])
 		var/datum/component/armor/armor_component = GetComponent(/datum/component/armor)
@@ -421,6 +429,12 @@
 	var/storage_depth_matters = TRUE
 	if(istype(src.loc, /obj/item/storage))
 		S = src.loc
+		if(user.s_active == S)
+			if(!S.Adjacent(user))
+				S.close(user)
+				return
+			// Internal compartments can be deeper than ordinary item adjacency permits.
+			storage_depth_matters = FALSE
 		if(!S.care_about_storage_depth)
 			storage_depth_matters = FALSE
 	if(storage_depth_matters && !src.Adjacent(user))
@@ -543,7 +557,8 @@
 	SEND_SIGNAL(src, COMSIG_ITEM_DROPPED, user)
 	in_inventory = FALSE
 
-	SEND_SIGNAL(user, COMSIG_MOB_REMOVE_FOOTSTEP_SOUND, src, movement_sounds)
+	if(user)
+		SEND_SIGNAL(user, COMSIG_MOB_REMOVE_FOOTSTEP_SOUND, src, movement_sounds)
 
 	user?.update_equipment_speed_mods()
 	try_make_persistent_trash()
@@ -552,6 +567,11 @@
 	SHOULD_CALL_PARENT(TRUE)
 	..()
 	try_make_persistent_trash() // Trash that gets thrown into disposal bins and ends up in the disposal areas shouldn't be persistent after all
+
+/obj/item/get_persistence_hint()
+	if(persistency_considered_trash)
+		return persistence_hint("Litter left aboard the SCCV Horizon can remain between rounds. Picking it up or putting it in storage removes it from persistence. Some areas, including disposal areas, do not preserve litter.", 3)
+	return ..()
 
 /obj/item/proc/try_make_persistent_trash()
 	SHOULD_NOT_OVERRIDE(TRUE)
@@ -762,9 +782,9 @@ GLOBAL_LIST_INIT(slot_flags_enumeration, list(
 			if(!O || !O.is_usable() || O.is_malfunctioning())
 				return FALSE
 		if(slot_l_store, slot_r_store)
-			if(!H.w_uniform && (slot_w_uniform in mob_equip))
+			if(!H.w_uniform && !H.pants && (slot_w_uniform in mob_equip))
 				if(!disable_warning)
-					to_chat(H, SPAN_WARNING("You need a jumpsuit before you can attach this [name]."))
+					to_chat(H, SPAN_WARNING("You need a jumpsuit or pants before you can put \the [src] in your pocket."))
 				return 0
 			if( w_class > 2 && !(slot_flags & SLOT_POCKET) )
 				return 0
@@ -812,7 +832,16 @@ GLOBAL_LIST_INIT(slot_flags_enumeration, list(
 					to_chat(H, SPAN_WARNING("You need a jumpsuit before you can attach this [name]."))
 				return 0
 			var/obj/item/clothing/under/uniform = H.w_uniform
-			if(LAZYLEN(uniform.accessories) && !uniform.can_attach_accessory(src))
+			if(istype(src, /obj/item/radio/headset/wrist/clip))
+				if(!uniform)
+					if(!disable_warning)
+						to_chat(H, SPAN_WARNING("You need a jumpsuit before you can attach this [name]."))
+					return 0
+				if(!uniform.can_attach_radio(src))
+					if(!disable_warning)
+						to_chat(H, SPAN_WARNING("You cannot attach another clip-on radio to your [uniform]."))
+					return 0
+			else if(LAZYLEN(uniform.accessories) && !uniform.can_attach_accessory(src))
 				if (!disable_warning)
 					to_chat(H, SPAN_WARNING("You already have an accessory of this type attached to your [uniform]."))
 				return 0
@@ -877,13 +906,13 @@ GLOBAL_LIST_INIT(slot_flags_enumeration, list(
 
 		if(H != user)
 			M.visible_message(
-				SPAN_DANGER("[user] stabs [M] in the [eyes.singular_name] with [src]!"),
-				SPAN_DANGER("[user] stabs you in the [eyes.singular_name] with [src]!")
+				SPAN_DANGER("[user] stabs \the [M] in the [eyes.singular_name] with \the [src]!"),
+				SPAN_DANGER("[user] stabs you in the [eyes.singular_name] with \the [src]!")
 			)
 		else
 			user.visible_message( \
-				SPAN_DANGER("[user] stabs themself in the [eyes.singular_name] with [src]!"), \
-				SPAN_DANGER("You stab yourself in the [eyes.singular_name] with [src]!") \
+				SPAN_DANGER("[user] stabs themself in the [eyes.singular_name] with \the [src]!"), \
+				SPAN_DANGER("You stab yourself in the [eyes.singular_name] with \the [src]!")
 			)
 
 		eyes.take_damage(rand(3,4))
@@ -1354,7 +1383,7 @@ modules/mob/living/carbon/human/life.dm if you die, you will be zoomed out.
 	return FALSE
 
 /obj/item/proc/get_belt_overlay() //Returns the icon used for overlaying the object on a belt
-	return mutable_appearance('icons/obj/clothing/belt_overlays.dmi', icon_state)
+	return mutable_appearance('icons/obj/item/clothing/belts/belt_overlays.dmi', icon_state)
 
 /obj/item/proc/get_ear_examine_text(var/mob/user, var/ear_text = "left")
 	return "on [user.get_pronoun("his")] [ear_text] ear"
