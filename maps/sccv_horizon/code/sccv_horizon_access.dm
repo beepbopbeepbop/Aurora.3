@@ -43,18 +43,18 @@ ABSTRACT_TYPE(/datum/access/horizon)
 	name = "access marker (req_all: armory)"
 	req_access = list(/datum/access/horizon/armory::id)
 
-/datum/access/horizon/forensics_lockers
+/datum/access/horizon/forensics
 	id = 4
 	desc = "Forensics"
 	region = ACCESS_REGION_SECURITY
 
 /obj/effect/map_effect/marker/access/req_one/forensics_lockers
 	name = "access marker (req_one: forensics_lockers)"
-	req_one_access = list(/datum/access/horizon/forensics_lockers::id)
+	req_one_access = list(/datum/access/horizon/forensics::id)
 
 /obj/effect/map_effect/marker/access/req_all/forensics_lockers
 	name = "access marker (req_all: forensics_lockers)"
-	req_access = list(/datum/access/horizon/forensics_lockers::id)
+	req_access = list(/datum/access/horizon/forensics::id)
 
 /datum/access/horizon/medical
 	id = 5

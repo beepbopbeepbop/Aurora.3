@@ -82,6 +82,6 @@
 /obj/item/key/display_case/protektor
 	desc = "A key with \"PROTEKTOR DISPLAY CASE\" written on the label."
 	req_one_access = list(
-		/datum/access/hos::id,
-		/datum/access/captain::id
+		/datum/access/horizon/hos::id,
+		/datum/access/horizon/captain::id
 	)

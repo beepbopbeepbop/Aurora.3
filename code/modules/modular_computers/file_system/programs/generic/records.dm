@@ -47,8 +47,8 @@
 	extended_desc = "Used to view, edit and maintain medical records."
 	record_prefix = "Medical "
 
-	required_access_run = list(/datum/access/horizon/medical_equip::id, /datum/access/horizon/forensics_lockers::id, /datum/access/horizon/robotics::id, /datum/access/horizon/hop::id)
-	required_access_download = list(/datum/access/horizon/heads::id, /datum/access/horizon/medical_equip::id, /datum/access/horizon/forensics_lockers::id, /datum/access/horizon/robotics::id)
+	required_access_run = list(/datum/access/horizon/medical_equip::id, /datum/access/horizon/forensics::id, /datum/access/horizon/robotics::id, /datum/access/horizon/hop::id)
+	required_access_download = list(/datum/access/horizon/heads::id, /datum/access/horizon/medical_equip::id, /datum/access/horizon/forensics::id, /datum/access/horizon/robotics::id)
 	available_on_ntnet = TRUE
 
 	records_type = RECORD_MEDICAL | RECORD_VIRUS
@@ -64,7 +64,7 @@
 	extended_desc = "Used to view, edit and maintain security records"
 	record_prefix = "Security "
 
-	required_access_run = list(/datum/access/horizon/security::id, /datum/access/horizon/forensics_lockers::id, /datum/access/horizon/lawyer::id, /datum/access/horizon/hop::id)
+	required_access_run = list(/datum/access/horizon/security::id, /datum/access/horizon/forensics::id, /datum/access/horizon/lawyer::id, /datum/access/horizon/hop::id)
 	required_access_download = list(/datum/access/horizon/heads::id, /datum/access/horizon/security::id)
 	available_on_ntnet = TRUE
 

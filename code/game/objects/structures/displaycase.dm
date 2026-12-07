@@ -127,15 +127,15 @@
 
 /obj/structure/displaycase/captain_laser
 	spawn_contained_type = /obj/item/gun/energy/captain
-	req_access = list(/datum/access/captain::id)
+	req_access = list(/datum/access/horizon/captain::id)
 
 /obj/structure/displaycase/adhomai_map
 	spawn_contained_type = /obj/item/toy/adhomian_map
-	req_access = list(/datum/access/captain::id)
+	req_access = list(/datum/access/horizon/captain::id)
 
 /obj/structure/displaycase/protektor
 	spawn_contained_type = /obj/item/gun/projectile/revolver/hammerhead/protektor/unloaded
 	req_one_access = list(
-		/datum/access/hos::id,
-		/datum/access/captain::id
+		/datum/access/horizon/hos::id,
+		/datum/access/horizon/captain::id
 	)

@@ -128,7 +128,7 @@
 /obj/structure/closet/secure_closet/security/officer
 	name = "security officer's locker"
 	icon_state = "sec"
-	req_access = list(/datum/access/holding::id)
+	req_access = list(/datum/access/horizon/holding::id)
 
 /obj/structure/closet/secure_closet/security/officer/fill()
 	..()
@@ -148,7 +148,7 @@
 /obj/structure/closet/secure_closet/security/warden
 	name = "warden's locker"
 	icon_state = "warden"
-	req_access = list(/datum/access/armory::id)
+	req_access = list(/datum/access/horizon/armory::id)
 
 /obj/structure/closet/secure_closet/security/warden/fill()
 	..()
@@ -177,7 +177,7 @@
 /obj/structure/closet/secure_closet/security/hos
 	name = "head of security's locker"
 	icon_state = "hos"
-	req_access = list(/datum/access/hos::id)
+	req_access = list(/datum/access/horizon/hos::id)
 
 /obj/structure/closet/secure_closet/security/hos/fill()
 	..()
@@ -218,7 +218,7 @@
 /obj/structure/closet/secure_closet/security/investigator
 	name = "investigator's locker"
 	icon_state = "sec"
-	req_access = list(/datum/access/forensics::id)
+	req_access = list(/datum/access/horizon/forensics::id)
 
 /obj/structure/closet/secure_closet/security/investigator/fill()
 	..()
@@ -321,7 +321,7 @@
 	name = "evidence storage locker"
 	anchored = TRUE
 	canbemoved = TRUE
-	req_one_access = list(/datum/access/holding::id, /datum/access/armory::id, /datum/access/forensics::id)
+	req_one_access = list(/datum/access/horizon/holding::id, /datum/access/horizon/armory::id, /datum/access/horizon/forensics::id)
 
 // Contraband Storage Locker
 /obj/structure/closet/secure_closet/contraband

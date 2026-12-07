@@ -334,7 +334,7 @@ ABSTRACT_TYPE(/obj/structure/machinery/controlhub)
 /obj/structure/machinery/controlhub/security
 	name = "security department control hub"
 	icon_state = "holocontrol"
-	req_access = list(/datum/access/holding::id)
+	req_access = list(/datum/access/horizon/holding::id)
 	controls = list(
 	// General Departmental
 		"lobby door control" = list("type" = "airlock", "id" = "security_deck_2_lobby_door_interior", "functions" = 1),
@@ -360,7 +360,7 @@ ABSTRACT_TYPE(/obj/structure/machinery/controlhub)
 
 /obj/structure/machinery/controlhub/security/warden
 	name = "brig control hub"
-	req_access = list(/datum/access/armory::id)
+	req_access = list(/datum/access/horizon/armory::id)
 	controls = list(
 	// Warden's Office
 		"office desk shutters" = list("type" = "blast_door", "id" = "security_deck_2_warden_shutter_desk"),
@@ -376,7 +376,7 @@ ABSTRACT_TYPE(/obj/structure/machinery/controlhub)
 
 /obj/structure/machinery/controlhub/security/hos
 	name = "head of security's office control hub"
-	req_access = list(/datum/access/hos::id)
+	req_access = list(/datum/access/horizon/hos::id)
 	controls = list(
 	// General Departmental
 		"lobby door control" = list("type" = "airlock", "id" = "security_deck_2_lobby_door_interior", "functions" = 1),
@@ -395,7 +395,7 @@ ABSTRACT_TYPE(/obj/structure/machinery/controlhub)
 
 /obj/structure/machinery/controlhub/security/investigations
 	name = "investigations office control hub"
-	req_access = list(/datum/access/forensics::id)
+	req_access = list(/datum/access/horizon/forensics::id)
 	controls = list(
 	// Investigations Office
 		"exterior office door control" = list("type" = "airlock", "id" = "security_deck_2_hos_door_exterior", "functions" = 1),
@@ -408,4 +408,4 @@ ABSTRACT_TYPE(/obj/structure/machinery/controlhub)
 
 /obj/structure/machinery/controlhub/security/forensics
 	name = "forensics laboratory control hub"
-	req_access = list(/datum/access/forensics::id)
+	req_access = list(/datum/access/horizon/forensics::id)

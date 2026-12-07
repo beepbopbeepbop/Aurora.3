@@ -233,8 +233,8 @@ ABSTRACT_TYPE(/obj/item/storage/secure)
 
 /obj/item/storage/secure/safe/id_lock/hos
 	req_one_access = list(
-		/datum/access/hos::id,
-		/datum/access/captain::id
+		/datum/access/horizon/hos::id,
+		/datum/access/horizon/captain::id
 	)
 	starts_with = list(
 		/obj/item/ammo_magazine/a454 = 2,

@@ -18,7 +18,7 @@
 	)
 
 	job_access = list(
-		/datum/access/horizon/security::id, /datum/access/horizon/eva::id, /datum/access/horizon/sec_doors::id, /datum/access/horizon/holding::id, /datum/access/horizon/armory::id, /datum/access/horizon/forensics_lockers::id, /datum/access/horizon/morgue::id,
+		/datum/access/horizon/security::id, /datum/access/horizon/eva::id, /datum/access/horizon/sec_doors::id, /datum/access/horizon/holding::id, /datum/access/horizon/armory::id, /datum/access/horizon/forensics::id, /datum/access/horizon/morgue::id,
 		/datum/access/horizon/maint_tunnels::id, /datum/access/horizon/all_personal_lockers::id, /datum/access/horizon/research::id, /datum/access/horizon/engine::id, /datum/access/horizon/ship_weapons::id, /datum/access/horizon/mining::id,
 		/datum/access/horizon/medical::id, /datum/access/horizon/construction::id, /datum/access/horizon/mailsorting::id, /datum/access/horizon/heads::id, /datum/access/horizon/hos::id, /datum/access/horizon/RC_announce::id, /datum/access/horizon/keycard_auth::id,
 		/datum/access/horizon/gateway::id, /datum/access/horizon/external_airlocks::id, /datum/access/horizon/weapons::id, /datum/access/horizon/intrepid::id, /datum/access/horizon/spark::id, /datum/access/horizon/quark::id, /datum/access/horizon/canary::id, /datum/access/horizon/teleporter::id
@@ -147,7 +147,7 @@
 	)
 
 	job_access = list(
-		/datum/access/horizon/security::id, /datum/access/horizon/sec_doors::id, /datum/access/horizon/forensics_lockers::id, /datum/access/horizon/morgue::id, /datum/access/horizon/weapons::id
+		/datum/access/horizon/security::id, /datum/access/horizon/sec_doors::id, /datum/access/horizon/forensics::id, /datum/access/horizon/morgue::id, /datum/access/horizon/weapons::id
 	)
 	minimal_player_age = 3
 	outfit = /obj/outfit/job/forensics
