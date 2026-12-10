@@ -73,10 +73,6 @@
 
 /obj/item/modular_computer/handheld/preset/engineering/ce/Initialize()
 	. = ..()
-	card_slot.stored_item = new /obj/item/pen/fountain
-
-/obj/item/modular_computer/handheld/preset/engineering/ce/Initialize()
-	. = ..()
 	card_slot.stored_item = new /obj/item/pen/fountain/head
 
 // Supply
@@ -136,10 +132,6 @@
 
 /obj/item/modular_computer/handheld/preset/medical/cmo/Initialize()
 	. = ..()
-	card_slot.stored_item = new /obj/item/pen/fountain
-
-/obj/item/modular_computer/handheld/preset/medical/cmo/Initialize()
-	. = ..()
 	card_slot.stored_item = new /obj/item/pen/fountain/head
 
 // Science
@@ -158,10 +150,6 @@
 /obj/item/modular_computer/handheld/preset/research/rd
 	_app_preset_type = /datum/modular_computer_app_presets/research/rd
 	default_hard_drive_type = /obj/item/computer_hardware/hard_drive
-
-/obj/item/modular_computer/handheld/preset/research/rd/Initialize()
-	. = ..()
-	card_slot.stored_item = new /obj/item/pen/fountain
 
 /obj/item/modular_computer/handheld/preset/research/rd/Initialize()
 	. = ..()
@@ -187,10 +175,6 @@
 /obj/item/modular_computer/handheld/preset/security/hos
 	_app_preset_type = /datum/modular_computer_app_presets/security/hos
 	default_hard_drive_type = /obj/item/computer_hardware/hard_drive
-
-/obj/item/modular_computer/handheld/preset/security/hos/Initialize()
-	. = ..()
-	card_slot.stored_item = new /obj/item/pen/fountain
 
 /obj/item/modular_computer/handheld/preset/security/hos/Initialize()
 	. = ..()

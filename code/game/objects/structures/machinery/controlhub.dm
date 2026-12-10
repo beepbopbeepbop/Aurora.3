@@ -364,6 +364,7 @@ ABSTRACT_TYPE(/obj/structure/machinery/controlhub)
 	controls = list(
 	// Warden's Office
 		"office desk shutters" = list("type" = "blast_door", "id" = "security_deck_2_warden_shutter_desk"),
+		"office safety shutters" = list("type" = "blast_door", "id" = "security_deck_2_warden_shutter_lockdown"),
 	// Brig
 		"cell A communal access" = list("type" = "blast_door", "id" = "security_deck_2_brig_shutter_cell_a"),
 		"cell B communal access" = list("type" = "blast_door", "id" = "security_deck_2_brig_shutter_cell_b"),
