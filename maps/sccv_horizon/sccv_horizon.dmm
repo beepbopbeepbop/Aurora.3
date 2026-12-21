@@ -5498,25 +5498,8 @@
 /turf/simulated/floor,
 /area/horizon/maintenance/deck_3/aft/holodeck)
 "aLQ" = (
-/obj/effect/floor_decal/corner/dark_blue{
-	dir = 10
-	},
-/obj/structure/machinery/camera/motion{
-	c_tag = "Deck 2 - Teleporter";
-	dir = 1;
-	network = list("Command","Security")
-	},
-/obj/structure/closet/walllocker/medical/firstaid{
-	pixel_y = -32
-	},
-/obj/effect/floor_decal/industrial/outline/medical,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/random/pottedplant,
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/wood,
 /area/horizon/crew/central_ring_lounge)
 "aLT" = (
 /obj/structure/machinery/vending/coffee/free{
@@ -5862,14 +5845,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/horizon/command/bridge/aibunker)
-"aOB" = (
-/obj/structure/machinery/suit_storage_unit/standard_unit,
-/obj/effect/floor_decal/industrial/outline/yellow,
-/obj/structure/machinery/light/small{
-	dir = 1
-	},
-/turf/simulated/floor/tiled/dark/full,
-/area/horizon/crew/central_ring_lounge)
 "aOI" = (
 /turf/simulated/wall/r_wall,
 /area/horizon/maintenance/substation/engineering)
@@ -6340,21 +6315,6 @@
 /turf/simulated/floor,
 /area/horizon/maintenance/deck_2/wing/port/far)
 "aSo" = (
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 8
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/dark_blue/diagonal,
-/obj/effect/floor_decal/spline/plain/blue{
-	dir = 1
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -6364,15 +6324,6 @@
 /turf/simulated/floor/carpet/darkblue,
 /area/horizon/crew/central_ring_lounge)
 "aSx" = (
-/obj/effect/floor_decal/corner/dark_blue/diagonal,
-/obj/effect/floor_decal/industrial/warning{
-	dir = 1
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /turf/simulated/floor/carpet/darkblue,
 /area/horizon/crew/central_ring_lounge)
 "aSC" = (
@@ -11609,16 +11560,6 @@
 /area/antag/mercenary)
 "bBP" = (
 /obj/structure/lattice/catwalk/indoor/grate,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/disposalpipe/trunk{
-	dir = 8
-	},
-/obj/structure/machinery/disposal/small/west,
-/obj/structure/lattice/catwalk/indoor/grate/white,
 /turf/simulated/floor,
 /area/horizon/service/cafeteria)
 "bBS" = (
@@ -17051,10 +16992,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/horizon/maintenance/substation/wing_starboard)
-"cmA" = (
-/obj/structure/lattice/catwalk/indoor/grate/white,
-/turf/simulated/floor,
-/area/horizon/service/cafeteria)
 "cmF" = (
 /obj/random/loot,
 /obj/random/dirt_75,
@@ -24409,17 +24346,8 @@
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/engineering/reactor/indra/mainchamber)
 "dfS" = (
-/obj/structure/machinery/teleport/pad,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/machinery/light/small{
-	dir = 1
-	},
 /obj/structure/bed/stool/chair/sofa/left/green,
-/turf/simulated/floor/bluegrid,
+/turf/simulated/floor/wood,
 /area/horizon/crew/central_ring_lounge)
 "dfT" = (
 /obj/structure/table/standard,
@@ -24765,26 +24693,13 @@
 /turf/simulated/floor/airless,
 /area/horizon/engineering/atmos)
 "did" = (
-/obj/structure/cable/green{
-	icon_state = "2-4"
-	},
 /obj/structure/disposalpipe/segment{
 	dir = 4;
 	icon_state = "pipe-c"
 	},
 /obj/structure/lattice/catwalk/indoor/grate/dark,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/cable/green{
 	icon_state = "2-4"
-	},
-/obj/structure/lattice/catwalk/indoor/grate/dark,
-/obj/structure/disposalpipe/segment{
-	dir = 1;
-	icon_state = "pipe-c"
 	},
 /obj/structure/machinery/atmospherics/pipe/simple/hidden,
 /turf/simulated/floor/plating,
@@ -25229,13 +25144,10 @@
 /turf/simulated/floor/tiled,
 /area/horizon/operations/loading)
 "dll" = (
-/obj/effect/floor_decal/corner/dark_blue/full{
+/obj/structure/machinery/light/small{
 	dir = 1
 	},
-/obj/effect/floor_decal/industrial/warning{
-	dir = 8
-	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/wood,
 /area/horizon/crew/central_ring_lounge)
 "dln" = (
 /obj/effect/map_effect/window_spawner/full/reinforced/grille/firedoor,
@@ -26604,13 +26516,6 @@
 "dtz" = (
 /obj/structure/disposalpipe/segment/mainline,
 /obj/structure/lattice/catwalk/indoor/grate,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/disposalpipe/segment,
-/obj/structure/lattice/catwalk/indoor/grate/white,
 /turf/simulated/floor,
 /area/horizon/service/cafeteria)
 "dtL" = (
@@ -34533,13 +34438,6 @@
 "etv" = (
 /turf/simulated/floor/tiled,
 /area/horizon/hangar/intrepid)
-"etE" = (
-/obj/effect/map_effect/window_spawner/full/borosilicate/reinforced/firedoor,
-/obj/structure/machinery/door/blast/shutters/open{
-	id = "teleporter"
-	},
-/turf/simulated/floor/tiled/dark/full,
-/area/horizon/crew/central_ring_lounge)
 "etJ" = (
 /obj/effect/floor_decal/corner_wide/yellow{
 	dir = 6
@@ -42442,13 +42340,6 @@
 	dir = 4
 	},
 /obj/structure/lattice/catwalk/indoor/grate,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/disposalpipe/segment,
-/obj/structure/lattice/catwalk/indoor/grate/white,
 /turf/simulated/floor,
 /area/horizon/service/cafeteria)
 "fxW" = (
@@ -43649,20 +43540,6 @@
 /area/horizon/hangar/intrepid)
 "fGC" = (
 /obj/structure/disposalpipe/segment,
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
-/obj/structure/machinery/light/floor{
-	dir = 1
-	},
-/obj/effect/floor_decal/spline/plain/red{
-	dir = 8
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -46899,10 +46776,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/horizon/security/firing_range)
-"gcB" = (
-/obj/item/radio/intercom/east,
-/turf/simulated/floor/tiled/dark/full,
-/area/horizon/crew/central_ring_lounge)
 "gcE" = (
 /obj/effect/floor_decal/corner/brown/diagonal,
 /obj/structure/machinery/computer/holodeck_control/Horizon/beta{
@@ -52142,9 +52015,6 @@
 /turf/space,
 /area/horizon/exterior)
 "gMG" = (
-/obj/structure/machinery/suit_storage_unit/standard_unit,
-/obj/effect/floor_decal/industrial/outline/yellow,
-/obj/structure/machinery/firealarm/east,
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/crew/central_ring_lounge)
 "gML" = (
@@ -53227,15 +53097,6 @@
 /area/horizon/maintenance/deck_1/main/starboard)
 "gUc" = (
 /obj/structure/lattice/catwalk/indoor/grate/dark,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/lattice/catwalk/indoor/grate/dark,
-/obj/structure/disposalpipe/junction{
-	dir = 1
-	},
 /obj/structure/machinery/atmospherics/pipe/simple/hidden,
 /turf/simulated/floor/plating,
 /area/horizon/maintenance/deck_2/service/port)
@@ -55569,13 +55430,6 @@
 /area/horizon/rnd/xenological)
 "hlG" = (
 /obj/structure/lattice/catwalk/indoor/grate/dark,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/disposalpipe/segment/mainline,
-/obj/structure/lattice/catwalk/indoor/grate/dark,
 /obj/structure/machinery/atmospherics/pipe/simple/hidden{
 	dir = 10
 	},
@@ -56045,17 +55899,6 @@
 /turf/simulated/floor/tiled/full,
 /area/horizon/crew/fitness/changing)
 "hom" = (
-/obj/effect/floor_decal/corner/dark_blue{
-	dir = 6
-	},
-/obj/structure/machinery/atmospherics/unary/vent_pump/on{
-	dir = 8
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/item/radio/intercom/east,
 /turf/simulated/floor/wood,
 /area/horizon/crew/central_ring_lounge)
@@ -61557,11 +61400,6 @@
 /turf/simulated/open,
 /area/horizon/stairwell/port/deck_3)
 "hYw" = (
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/effect/map_effect/window_spawner/full/reinforced/polarized/firedoor{
 	id = "chapel"
 	},
@@ -71844,15 +71682,9 @@
 "joX" = (
 /obj/structure/disposalpipe/segment/mainline,
 /obj/structure/lattice/catwalk/indoor/grate,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/disposalpipe/junction{
 	icon_state = "pipe-j2"
 	},
-/obj/structure/lattice/catwalk/indoor/grate/white,
 /turf/simulated/floor,
 /area/horizon/service/cafeteria)
 "jpd" = (
@@ -72502,18 +72334,6 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/segment/mainline{
-	dir = 4
-	},
-/obj/structure/lattice/catwalk/indoor/grate,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
 /obj/structure/lattice/catwalk/indoor/grate/smooth,
@@ -74105,7 +73925,7 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 10
 	},
-/obj/structure/lattice/catwalk/indoor/grate/white,
+/obj/structure/lattice/catwalk/indoor/grate,
 /turf/simulated/floor,
 /area/horizon/service/cafeteria)
 "jEi" = (
@@ -85812,15 +85632,6 @@
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/structure/lattice/catwalk/indoor/grate,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/disposalpipe/segment,
-/obj/structure/lattice/catwalk/indoor/grate/white,
 /turf/simulated/floor,
 /area/horizon/service/cafeteria)
 "lel" = (
@@ -87363,20 +87174,15 @@
 	},
 /area/centcom/legion)
 "loN" = (
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/machinery/door/firedoor{
 	req_one_access = list(24,11,67,73);
 	dir = 4
 	},
+/obj/effect/floor_decal/industrial/hatch_door/yellow,
 /obj/structure/machinery/door/airlock/maintenance{
 	dir = 4;
 	name = "Central Ring Lounge Maintenance"
 	},
-/obj/effect/floor_decal/industrial/hatch_door/yellow,
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/crew/central_ring_lounge)
 "loP" = (
@@ -88710,7 +88516,6 @@
 /obj/structure/ladder/up{
 	pixel_y = 10
 	},
-/obj/structure/machinery/alarm/east,
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/crew/central_ring_lounge)
 "lxk" = (
@@ -89112,18 +88917,6 @@
 /turf/simulated/floor/plating,
 /area/horizon/engineering/atmos/air)
 "lzK" = (
-/obj/effect/floor_decal/corner/dark_blue/diagonal,
-/obj/effect/floor_decal/industrial/warning/corner{
-	dir = 4
-	},
-/obj/effect/floor_decal/spline/plain/blue{
-	dir = 8
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/table/wood,
 /obj/random/pottedplant_small{
 	pixel_x = 4;
@@ -99995,34 +99788,13 @@
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/maintenance/deck_2/aft)
 "mRl" = (
-/obj/structure/machinery/button/remote/airlock{
-	dir = 10;
-	id = "teleporter";
-	name = "Teleporter Bolt Control";
-	pixel_x = -8;
-	pixel_y = 25;
-	specialfunctions = 4
-	},
-/obj/structure/machinery/button/remote/blast_door{
-	dir = 1;
-	id = "teleporter";
-	name = "Teleporter Shutters";
-	pixel_y = 25;
-	pixel_x = 6
-	},
-/obj/structure/table/reinforced/glass,
-/obj/item/modular_computer/laptop/preset/command/teleporter{
-	pixel_y = 12
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/bed/stool/chair/sofa/corner/convex/green{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/dark,
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/turf/simulated/floor/wood,
 /area/horizon/crew/central_ring_lounge)
 "mRn" = (
 /obj/structure/platform/ledge,
@@ -102444,24 +102216,6 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
-/obj/structure/lattice/catwalk/indoor/grate,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/structure/disposalpipe/segment/mainline{
-	icon_state = "pipe-c-yellow"
-	},
-/obj/structure/cable/green{
-	icon_state = "2-8"
-	},
 /obj/structure/lattice/catwalk/indoor/grate/smooth,
 /turf/simulated/floor/plating,
 /area/horizon/hallway/primary/deck_2/central)
@@ -103377,18 +103131,6 @@
 /turf/simulated/floor/tiled/white,
 /area/horizon/security/autopsy_laboratory)
 "nnF" = (
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/effect/floor_decal/corner/dark_blue/diagonal,
-/obj/effect/floor_decal/industrial/loading/security{
-	dir = 1
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/machinery/atmospherics/unary/vent_pump/on{
 	dir = 8
 	},
@@ -110989,22 +110731,8 @@
 /turf/simulated/floor/tiled/gunmetal,
 /area/horizon/operations/warehouse)
 "ona" = (
-/obj/effect/floor_decal/corner/dark_blue{
-	dir = 5
-	},
-/obj/effect/floor_decal/industrial/warning{
-	dir = 4
-	},
-/obj/effect/floor_decal/spline/plain/blue{
-	dir = 8
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/bed/stool/chair/sofa/green,
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/wood,
 /area/horizon/crew/central_ring_lounge)
 "ond" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -112422,23 +112150,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/horizon/gunnery/weapon_systems/casemate/longbow)
-"ovQ" = (
-/obj/effect/floor_decal/corner/dark_green{
-	dir = 4
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/effect/floor_decal/corner/dark_green{
-	dir = 4
-	},
-/obj/structure/machinery/navbeacon{
-	patrol_number = 5
-	},
-/turf/simulated/floor/tiled,
-/area/horizon/hallway/primary/deck_3/central)
 "ovS" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9
@@ -116129,35 +115840,10 @@
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/stairwell/bridge/deck_2)
 "oUt" = (
-/obj/structure/table/reinforced/glass,
-/obj/item/storage/box/large/flares{
-	pixel_y = 18
-	},
-/obj/item/hand_tele{
-	pixel_x = -5;
-	pixel_y = 7
-	},
-/obj/item/radio/beacon{
-	pixel_x = 8;
-	pixel_y = 6
-	},
-/obj/item/radio/beacon{
-	pixel_x = 8;
-	pixel_y = 3
-	},
-/obj/item/radio/beacon{
-	pixel_x = 8;
-	pixel_y = -1
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/bed/stool/chair/sofa/right/green{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/wood,
 /area/horizon/crew/central_ring_lounge)
 "oUx" = (
 /obj/random/maintenance_junk_or_loot,
@@ -124969,21 +124655,6 @@
 	dir = 8;
 	icon_state = "pipe-c"
 	},
-/obj/structure/machinery/atmospherics/pipe/manifold/hidden{
-	dir = 1
-	},
-/obj/effect/floor_decal/spline/plain/green,
-/obj/structure/cable/green{
-	icon_state = "1-8"
-	},
-/obj/effect/floor_decal/spline/plain/corner/red{
-	dir = 4
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/effect/floor_decal/spline/plain/green,
 /obj/structure/cable/green{
 	icon_state = "1-8"
@@ -127285,12 +126956,6 @@
 	},
 /area/horizon/shuttle/canary)
 "qsT" = (
-/obj/effect/floor_decal/industrial/outline/security,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/table/wood,
 /turf/simulated/floor/wood,
 /area/horizon/crew/central_ring_lounge)
@@ -127778,20 +127443,12 @@
 /turf/simulated/floor/tiled/dark/full,
 /area/horizon/stairwell/engineering/deck_2)
 "qwt" = (
-/obj/structure/bed/stool/chair/office/dark{
-	dir = 4
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/table/wood,
 /obj/item/flashlight/lamp/green{
 	pixel_x = -4;
 	pixel_y = 12
 	},
-/turf/simulated/floor/carpet/rubber,
+/turf/simulated/floor/carpet/darkblue,
 /area/horizon/crew/central_ring_lounge)
 "qwu" = (
 /obj/effect/floor_decal/corner/dark_blue/diagonal,
@@ -133223,22 +132880,6 @@
 /obj/structure/machinery/alarm/south,
 /turf/simulated/floor/wood,
 /area/horizon/command/bridge/meeting_room)
-"reR" = (
-/obj/item/modular_computer/console/preset/command/teleporter,
-/obj/structure/machinery/light/small{
-	dir = 1
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/machinery/light/small{
-	dir = 1
-	},
-/obj/structure/bed/stool/chair/sofa/green,
-/turf/simulated/floor/carpet/rubber,
-/area/horizon/crew/central_ring_lounge)
 "reX" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 4
@@ -151981,6 +151622,9 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
+/obj/effect/floor_decal/corner/dark_green{
+	dir = 8
+	},
 /turf/simulated/floor/tiled,
 /area/horizon/hallway/primary/deck_3/central)
 "tzE" = (
@@ -152412,19 +152056,6 @@
 	dir = 5
 	},
 /obj/structure/lattice/catwalk/indoor/grate,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 5
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 5
-	},
-/obj/structure/disposalpipe/segment,
-/obj/structure/lattice/catwalk/indoor/grate/white,
 /turf/simulated/floor,
 /area/horizon/service/cafeteria)
 "tCI" = (
@@ -155242,14 +154873,7 @@
 /turf/simulated/floor/tiled/dark/full,
 /area/shuttle/mercenary)
 "tYv" = (
-/obj/structure/machinery/light/small,
-/obj/effect/floor_decal/industrial/outline/blue,
-/obj/structure/table/rack,
-/obj/item/tank/oxygen,
-/obj/item/tank/oxygen,
-/obj/item/gps,
-/obj/item/gps,
-/turf/simulated/floor/tiled/dark/full,
+/turf/simulated/wall,
 /area/horizon/crew/central_ring_lounge)
 "tYz" = (
 /obj/structure/shuttle_part/scc_space_ship{
@@ -159398,9 +159022,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/floor_decal/corner/dark_green{
-	dir = 10
-	},
+/obj/effect/floor_decal/corner/dark_green,
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
@@ -160996,13 +160618,6 @@
 /turf/space,
 /area/horizon/exterior)
 "uHW" = (
-/obj/structure/machinery/light/floor,
-/obj/effect/floor_decal/industrial/outline/security,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/machinery/camera/network/second_deck{
 	c_tag = "Deck 2 - Central Ring Lounge";
 	dir = 1
@@ -161069,14 +160684,6 @@
 	},
 /obj/structure/machinery/disposal/small/west,
 /obj/structure/lattice/catwalk/indoor/grate,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/lattice/catwalk/indoor/grate/white,
 /turf/simulated/floor,
 /area/horizon/service/cafeteria)
 "uIj" = (
@@ -172939,16 +172546,10 @@
 /turf/unsimulated/floor/plating,
 /area/centcom/specops)
 "wjO" = (
-/obj/structure/machinery/light/floor,
-/obj/effect/floor_decal/industrial/outline/security,
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/machinery/alarm/east,
 /obj/structure/table/wood,
-/turf/simulated/floor/tiled/dark/full,
+/obj/structure/machinery/firealarm/south,
+/turf/simulated/floor/wood,
 /area/horizon/crew/central_ring_lounge)
 "wkc" = (
 /obj/structure/bed/stool/chair/office/light{
@@ -179805,21 +179406,6 @@
 /turf/unsimulated/floor,
 /area/centcom/specops)
 "xam" = (
-/obj/effect/floor_decal/corner/dark_blue/diagonal,
-/obj/effect/floor_decal/spline/plain/corner/blue{
-	dir = 4
-	},
-/obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/structure/machinery/atmospherics/unary/vent_scrubber/on{
-	dir = 8
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /obj/structure/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -184789,17 +184375,6 @@
 /turf/simulated/floor/tiled/dark,
 /area/horizon/security/hallway)
 "xFX" = (
-/obj/effect/floor_decal/corner/dark_blue{
-	dir = 6
-	},
-/obj/effect/floor_decal/industrial/warning/corner{
-	dir = 1
-	},
-/obj/merge_conflict_marker{
-	name = "---Merge Conflict Marker---";
-
-	desc = "A best-effort merge was performed. You must resolve this conflict yourself (manually) and remove this object once complete."
-	},
 /turf/simulated/floor/wood,
 /area/horizon/crew/central_ring_lounge)
 "xGb" = (
@@ -189085,9 +188660,6 @@
 /obj/structure/machinery/light,
 /turf/simulated/floor/tiled,
 /area/horizon/storage/primary)
-"ykJ" = (
-/turf/simulated/wall/r_wall,
-/area/horizon/crew/central_ring_lounge)
 "ykN" = (
 /obj/item/modular_computer/console/preset/security{
 	dir = 8
@@ -291971,12 +291543,12 @@ oyk
 pIF
 peo
 aCw
-ykJ
+tYv
 vFL
 vFL
 oon
 vFL
-ykJ
+tYv
 gBM
 cHF
 mlB
@@ -292228,12 +291800,12 @@ bys
 gCQ
 xTJ
 qtl
-ykJ
+tYv
 mRl
 oUt
 dKQ
 pox
-ykJ
+tYv
 emu
 rxO
 fao
@@ -292486,7 +292058,7 @@ gCQ
 xTJ
 ovK
 hYw
-reR
+ona
 qwt
 aSo
 aLQ
@@ -293256,12 +292828,12 @@ lWC
 dJd
 kFC
 ovK
-etE
+tYv
 dll
 xFX
 hom
 wjO
-etE
+tYv
 mwl
 ixU
 vBA
@@ -293513,12 +293085,12 @@ gAT
 ati
 fnk
 ovK
-ykJ
-aOB
+tYv
+tYv
 loN
 tYv
-ykJ
-ykJ
+tYv
+tYv
 wWL
 fao
 fao
@@ -293770,11 +293342,11 @@ uGo
 uGo
 dVf
 qgE
-ykJ
+tYv
 gMG
-gcB
+gMG
 lxd
-ykJ
+tYv
 nmu
 slC
 iKg
@@ -294027,11 +293599,11 @@ bZn
 lJh
 jKm
 ovK
-ykJ
-ykJ
-ykJ
-ykJ
-ykJ
+tYv
+gMG
+gMG
+gMG
+tYv
 xAL
 slC
 iKg
@@ -356475,9 +356047,9 @@ hhc
 ntz
 nbD
 glv
-ovQ
+gkf
 uyZ
-cmA
+bBP
 jEg
 uIi
 tQv
@@ -356487,9 +356059,9 @@ kFO
 fuK
 bOj
 mKz
-cmA
 bBP
-cmA
+bBP
+bBP
 wGH
 wGH
 wet

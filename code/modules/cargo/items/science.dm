@@ -249,7 +249,7 @@
 	items = list(
 		/obj/item/storage/box/shells/tranquilizer
 	)
-	access = /datum/access/research::id
+	access = list(/datum/access/horizon/research::id)
 	container_type = "crate"
 	groupable = TRUE
 	spawn_amount = 1

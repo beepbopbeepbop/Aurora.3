@@ -714,7 +714,7 @@
 	new /obj/item/clothing/shoes/magboots(src)
 	new /obj/item/clothing/head/helmet/space/void/coalition/guardian(src)
 	new /obj/item/melee/energy/sword/knife/axiom(src)
-	new /obj/item/gun/projectile/revolver/mateba(src)
+	new /obj/item/gun/projectile/revolver/hammerhead(src)
 	new /obj/item/ammo_magazine/a454(src)
 	new /obj/item/ammo_magazine/a454(src)
 	new /obj/item/ammo_magazine/a454(src)

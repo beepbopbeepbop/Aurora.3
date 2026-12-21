@@ -98,7 +98,7 @@
 	accessory = list(/obj/item/clothing/accessory/flagpatch/axiom = 1, /obj/item/clothing/accessory/badge/trinary = 1,
 		/obj/item/clothing/accessory/holster/hip = 1)
 	l_ear = /obj/item/radio/headset/ship
-	backpack_contents = list(/obj/item/storage/box/survival = 1, /obj/item/melee/energy/sword/knife/axiom = 1, /obj/item/gun/projectile/revolver/mateba = 1, /obj/item/ammo_magazine/a454 = 4)
+	backpack_contents = list(/obj/item/storage/box/survival = 1, /obj/item/melee/energy/sword/knife/axiom = 1, /obj/item/gun/projectile/revolver/hammerhead = 1, /obj/item/ammo_magazine/a454 = 4)
 
 /datum/ghostspawner/human/ecclesiastical_missionary
 	name = "Ecclesiastical Missionary"
