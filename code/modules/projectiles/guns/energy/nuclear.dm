@@ -28,6 +28,11 @@
 
 	var/crit_fail = 0 //Added crit_fail as a local variable
 
+/obj/item/gun/energy/gun/practice
+	name = "\improper EC-4P practice energy carbine"
+	desc = "A modified version of the EC-4. It fires less concentrated laser beams that are visible, but ultimately harmless, designed for target practice."
+	projectile_type = /obj/projectile/beam/practice
+
 /obj/item/gun/energy/gun/mounted
 	name = "mounted energy gun"
 	desc_extended = null
